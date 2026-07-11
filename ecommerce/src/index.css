@@ -1,0 +1,124 @@
+#root{
+  display: flex;
+  flex-direction: row;
+}
+
+.carrito{
+  color:aliceblue;
+}
+.me-auto{
+  width: 100%;
+  padding-left: 30px;
+  div{
+    padding: 0%;
+    margin: 0%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+}
+#logo{
+  width: 100px;
+  padding: 0%;
+  margin: 0%;
+}
+#brand{
+  padding: 0%;
+  margin: 0%;
+}
+
+body{
+  background-color: #4b33a8;
+}
+
+#contenedor{
+  background-color: white;
+  margin-bottom: 2%;
+  margin-top:2% ;
+  margin-left: 0%;
+}
+
+.card-body-custom{
+  background-color: #4b33a8;
+  color: white;
+}
+
+
+.boton-card{
+  background-color: white;
+  color: #4b33a8;
+  border: none;
+}
+.boton-card:hover{
+  background-color: white;
+  color: #4b33a8;
+  border: none;
+}
+
+
+.nav{
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  align-items: center;
+  text-align: center;
+  width: 190px;
+  padding-right: 0%;
+}
+
+.link-nav{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
+
+}
+
+.link-nav:focus{
+  background-color: white;
+  color: wheat;
+  width: 100%;
+  padding-left: 800px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.bg{
+  background-color: #4b33a8;
+}
+
+@media (max-width: 768px) {
+  #root{
+    flex-direction: column;
+  }
+  .nav {
+      flex-direction: column;
+      margin-left: auto;
+      margin-right: auto;
+      .collapsed{
+        align-items: center;
+
+      }
+  }
+  .me-auto{
+    padding: 0%;
+  }
+
+
+  #links{
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+      justify-content: space-between;
+    }
+  
+  .nav .nav-link {
+      text-align: center; 
+  }
+
+  .link-nav:focus{
+    background-color: white;
+    color: wheat;
+    padding-left: 0;
+    border-radius: 20px;
+  }
+}
